@@ -1,0 +1,16 @@
+data_dir: "data/SST-2"
+model_name: "bert-base-uncased"
+max_len: 128
+train_batch_size: 16
+eval_batch_size: 64
+learning_rate: 0.00001
+weight_decay: 0.01
+epochs: 3
+patience: 2
+warmup_ratio: 0.1
+seed: 42
+num_workers: 0
+output_dir: "outputs"
+run_name: "sst2_run"
+resume_checkpoint: ""
+use_fixed_padding: false
